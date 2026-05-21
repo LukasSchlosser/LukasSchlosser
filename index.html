@@ -1,61 +1,136 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Luki's Recipe Book</title>
+    <title>Recipe Book</title>
+
+    <style>
+        body {
+            background-color: lightyellow;
+            font-family: Arial;
+        }
+
+        h1 {
+            color: darkred;
+        }
+
+        h2 {
+            color: green;
+        }
+
+        table, th, td {
+            border: 1px solid black;
+        }
+
+        th {
+            background-color: orange;
+        }
+
+        img {
+            width: 250px;
+        }
+    </style>
 </head>
 
 <body>
 
-    <h1>Luki's Recipe Book</h1>
+    <h1>My Favorite Recipes</h1>
 
-    <h2>Recipe #1 - Gulasch</h2>
+    <h2>Contents</h2>
 
-    <p><b>Time:</b> 2 Stunden</p>
-    <p><b>Serves:</b> 4 Personen</p>
+    <ul>
+        <li><a href="#pizza">Pizza</a></li>
+        <li><a href="#pancakes">Pancakes</a></li>
+    </ul>
 
-    <table border="1">
+    <h2 id="pizza">Pizza</h2>
+
+    <img src="https://upload.wikimedia.org/wikipedia/commons/d/d3/Supreme_pizza.jpg">
+
+    <ul>
+        <li>Time: 30 minutes</li>
+        <li>Serves: 4 people</li>
+    </ul>
+
+    <table>
         <tr>
-            <th>Ingredients</th>
-            <th>Quantity</th>
+            <th>Ingredient</th>
+            <th>Amount</th>
         </tr>
 
         <tr>
-            <td>Möhren</td>
-            <td>3</td>
+            <td>Dough</td>
+            <td>1</td>
         </tr>
 
         <tr>
-            <td>Zwiebeln</td>
-            <td>2</td>
+            <td>Cheese</td>
+            <td>2 cups</td>
         </tr>
 
         <tr>
-            <td>Fleisch</td>
-            <td>800g</td>
+            <td>Tomato sauce</td>
+            <td>1 cup</td>
         </tr>
     </table>
 
-    <h3>Step 1</h3>
+    <p><strong>Steps:</strong></p>
+
+    <ol>
+        <li>Put sauce on the dough.</li>
+        <li>Add cheese.</li>
+        <li>Bake the pizza.</li>
+    </ol>
 
     <p>
-        Möhren schneiden, Zwiebeln würfeln und Fleisch anbraten.
+        Source:
+        <a href="https://www.allrecipes.com/">AllRecipes</a>
     </p>
 
-    <h3>Step 2</h3>
+    <h2 id="pancakes">Pancakes</h2>
+
+    <img src="https://upload.wikimedia.org/wikipedia/commons/2/2c/Stack_of_pancakes.jpg">
+
+    <ul>
+        <li>Time: 20 minutes</li>
+        <li>Serves: 2 people</li>
+    </ul>
+
+    <table>
+        <tr>
+            <th>Ingredient</th>
+            <th>Amount</th>
+        </tr>
+
+        <tr>
+            <td>Flour</td>
+            <td>1 cup</td>
+        </tr>
+
+        <tr>
+            <td>Milk</td>
+            <td>1 cup</td>
+        </tr>
+
+        <tr>
+            <td>Egg</td>
+            <td>1</td>
+        </tr>
+    </table>
+
+    <p><strong>Steps:</strong></p>
+
+    <ol>
+        <li>Mix the ingredients.</li>
+        <li>Pour into a pan.</li>
+        <li>Cook both sides.</li>
+    </ol>
 
     <p>
-        Alles zusammen kochen und 2 Stunden schmoren lassen.
+        Source:
+        <a href="https://www.bbcgoodfood.com/">BBC Good Food</a>
     </p>
 
-    <h3>Step 3</h3>
-
-    <p>
-        Petersilie dazugeben und servieren.
-    </p>
-
-    <p>
-        <b>Source:</b> Some recipes websites
-    </p>
-
+</body>
+</html>
 </body>
 </html>
